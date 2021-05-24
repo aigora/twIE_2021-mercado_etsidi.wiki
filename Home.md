@@ -16,7 +16,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
   
 ## Diagrama de flujo
 
-'![](https://github.com/aigora/punto_inicio/blob/master/images/Ejemplo_Wiki.png)'
+'![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Diagram.png)'
 
 
 
