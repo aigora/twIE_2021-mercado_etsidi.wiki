@@ -30,7 +30,7 @@ Una vez haya pasado la animación correspondiente, el usuario tiene que elegir a
 
 ![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen2.png)
 
-Cualquiera de las tiendas a las cuales el cliente haya decidido acceder, será una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios.
+Cualquiera de las tiendas a las cuales el cliente haya decidido acceder, será una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios. En este caso, hemos elegido charcutería, pero las 4 tiendas funcionan de la misma forma.
 
 ![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen3.png)
 
