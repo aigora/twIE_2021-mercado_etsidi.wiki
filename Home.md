@@ -16,6 +16,9 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
   
 ## Diagrama de flujo
 
+'![](https://github.com/aigora/punto_inicio/blob/master/images/Ejemplo_Wiki.png)'
+
+
 
 ## El programa funciona de esta manera
 
