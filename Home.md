@@ -24,11 +24,22 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 
 El usuario ve como carga automáticamente un letrero de MercadoEtsidi y un dibujo acerca de la disposición de las tiendas dentro del mercado.
 
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen1.png)
+
 Una vez haya pasado la animación correspondiente, el usuario tiene que elegir a que tienda quiere acceder o en su defecto, la opción de salir del programa.
 
-Cualquiera de las tiendas a las cuales el cliente haya decidido acceder, será una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios. Elegirá el producto que desee y la cantidad que corresponda. Una vez lo haya elegido se le preguntara si desea seguir comprando en esa misma tienda. Si elige que si, seguirá en esa misma sección. Si elige que no, le dará a elegir entre comprar en otra tienda y volver al menú principal, repitiendo este paso tantas veces como desee o elegir finalizar la compra.
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen2.png)
 
-El programa se encarga de hacer una suma del precio de las distintas tiendas mostrando el pantalla el precio total de la compra.
+Cualquiera de las tiendas a las cuales el cliente haya decidido acceder, será una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen3.png)
+
+Elegirá el producto que desee y la cantidad que corresponda. Una vez lo haya elegido se le preguntara si desea seguir comprando en esa misma tienda. Si elige que si, seguirá en esa misma sección. Si elige que no, le dará a elegir entre comprar en otra tienda y volver al menú principal, repitiendo este paso tantas veces como desee o elegir finalizar la compra.
+
+![](r
+oEgrama se encarga de hacer una suma del precio de las distintas tiendas mostrando el pantalla el precio total de la compra.
+
+![]()
 
 Cuando se elige finalizar la compra, el programa le pide al usuario unos datos para realizar el envió a domicilio almacenándolos en un fichero. Le solicita nombre, apellidos, numero de teléfono y dirección de envió.
 
