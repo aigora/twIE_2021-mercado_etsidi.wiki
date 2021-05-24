@@ -34,14 +34,21 @@ Cualquiera de las tiendas a las cuales el cliente haya decidido acceder, será u
 
 ![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen3.png)
 
-Elegirá el producto que desee y la cantidad que corresponda. Una vez lo haya elegido se le preguntara si desea seguir comprando en esa misma tienda. Si elige que si, seguirá en esa misma sección. Si elige que no, le dará a elegir entre comprar en otra tienda y volver al menú principal, repitiendo este paso tantas veces como desee o elegir finalizar la compra.
+Elegirá el producto que desee y la cantidad que corresponda. Una vez lo haya elegido se le preguntara si desea seguir comprando en esa misma tienda. 
 
-![](r
-oEgrama se encarga de hacer una suma del precio de las distintas tiendas mostrando el pantalla el precio total de la compra.
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen4.png)
 
-![]()
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen5.png)
 
-Cuando se elige finalizar la compra, el programa le pide al usuario unos datos para realizar el envió a domicilio almacenándolos en un fichero. Le solicita nombre, apellidos, numero de teléfono y dirección de envió.
+Si elige que si, seguirá en esa misma sección. Si elige que no, le dará a elegir entre comprar en otra tienda y volver al menú principal, repitiendo este paso tantas veces como desee o elegir finalizar la compra.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen6.png)
+
+El programa además se encarga de hacer una suma del precio de las distintas tiendas mostrando el pantalla el precio total de la compra.
+
+Cuando se elige finalizar la compra, el programa le pide al usuario unos datos para realizar el envió a domicilio almacenándolos en un fichero. Le solicita nombre, apellidos, numero de teléfono y dirección de envío.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen7.png)
 
 
 
