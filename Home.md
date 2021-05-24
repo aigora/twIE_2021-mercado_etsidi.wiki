@@ -23,10 +23,9 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 ## El programa funciona de esta manera
 
 El usuario ve como carga automáticamente un letrero de MercadoEtsidi y un dibujo acerca de la disposición de las tiendas dentro del mercado.
+Una vez haya pasado la animación correspondiente, el usuario tiene que elegir a que tienda quiere acceder o en su defecto, la opción de salir del programa.
 
 ![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen1.png)
-
-Una vez haya pasado la animación correspondiente, el usuario tiene que elegir a que tienda quiere acceder o en su defecto, la opción de salir del programa.
 
 ![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen2.png)
 
