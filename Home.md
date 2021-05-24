@@ -14,6 +14,8 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 * El programa principal, todo ello dentro de un switch-case para que el cliente pueda realizar la compra en las distintas tiendas del mercado, repitiendo el bucle tantas veces como sea necesario.
 * 7 ficheros. Uno por cada una de las distintas tiendas del mercado, enumerando los distintos productos e indicando su precio. `letero.txt` que contiene el letrero y `ImagenMercadoEtsidi.txt` que muestra la disposición del mercado. Y por ultimo `usuarios.txt` que almacena los datos introducidos para la entrega, guardando nombre, apellido, número de teléfono y dirección de entrega.
   
+## Diagrama de flujo
+
 
 ## El programa funciona de esta manera
 
