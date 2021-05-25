@@ -5,138 +5,156 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 * 2 estructuras donde se incluyen las variables acerca de los distintos productos y de realizar el envío a domicilio.
 * 6 funciones. Las cuales realizan:
     1. Muestra en pantalla el menú inicial, enumerando las distintas secciones del mercado.
-```
-       void MenuMercado()
-    {
-        printf("\t\t\t\t\t-----------------------------------------\n");
-        printf("\t\t\t\t\t-------------MERCADO ETSIDI.COM----------\n");
-        printf("\t\t\t\t\t-----------------------------------------\n\n");
-        Fecha();
-        printf("\n");
-        printf ("\t\t\t\t\t\t     1.-Charcuteria\n\n");
-        printf ("\t\t\t\t\t\t     2.-Pescaderia\n\n");
-        printf ("\t\t\t\t\t\t     3.-Panaderia\n\n");
-        printf ("\t\t\t\t\t\t     4.-Fruteria\n\n");
-        printf ("\t\t\t\t\t\t     5.-Salir del programa\n\n");
-        printf ("\t\t\t\t\t\t     Elige una opcion: ");
-    }
-```
+        ```
+           void MenuMercado()
+           {
+              printf("\t\t\t\t\t-----------------------------------------\n");
+              printf("\t\t\t\t\t-------------MERCADO ETSIDI.COM----------\n");
+              printf("\t\t\t\t\t-----------------------------------------\n\n");
+              Fecha();
+              printf("\n");
+              printf ("\t\t\t\t\t\t     1.-Charcuteria\n\n");
+              printf ("\t\t\t\t\t\t     2.-Pescaderia\n\n");
+              printf ("\t\t\t\t\t\t     3.-Panaderia\n\n");
+              printf ("\t\t\t\t\t\t     4.-Fruteria\n\n");
+              printf ("\t\t\t\t\t\t     5.-Salir del programa\n\n");
+              printf ("\t\t\t\t\t\t     Elige una opcion: ");
+           }
+          ```
 
-    2. Abre un fichero que corresponde a las disposición de la tiendas.
+    1. Abre un fichero que corresponde a las disposición de la tiendas.
 
-```
-void ImagenMercado()
-{
-    char c;
-    FILE *fd;
+        ```
+           void ImagenMercado()
+             {
+               char c;
+               FILE *fd;
 
-    printf("\033[2J");
+               printf("\033[2J");
 
-    fd = fopen("ImagenMercadoEtsidi.txt", "r");
+               fd = fopen("ImagenMercadoEtsidi.txt", "r");
 
-    if (fd == NULL)
-    {
-    printf("\nEl fichero no pudo ser abierto.");
-    }
-    while (fscanf(fd,"%c",&c) != EOF)
-    printf ("%c",c);
-    printf("\n");
-}
-```
+                if (fd == NULL)
+                   {
+                     printf("\nEl fichero no pudo ser abierto.");
+                    }
+                while (fscanf(fd,"%c",&c) != EOF)
+                printf ("%c",c);
+                printf("\n");
+              }
+        ```
 
-    3. Abre un fichero que corresponde al letrero del mercado.
+    1. Abre un fichero que corresponde al letrero del mercado.
 
-```
-void ImagenLetrero()
-{
-    char c;
-    FILE *fd;
+        ```
+           void ImagenLetrero()
+           {
+               char c;
+               FILE *fd;
 
-    printf("\033[2J");
+               printf("\033[2J");
 
-    fd = fopen("letrero.txt", "r");
+               fd = fopen("letrero.txt", "r");
 
-    if (fd == NULL)
-    {
-    printf("\nEl fichero no pudo ser abierto.");
-    }
-    while (fscanf(fd,"%c",&c) != EOF)
-    printf ("%c",c);
-    printf("\n");
-    delay(2);
-}
-```
+               if (fd == NULL)
+                  {
+                     printf("\nEl fichero no pudo ser abierto.");
+                  }
+               while (fscanf(fd,"%c",&c) != EOF)
+               printf ("%c",c);
+               printf("\n");
+               delay(2);
+             }
+        ```
 
-    4. Guarda en un fichero los datos recibidos para realizar la entrega.
+    1. Guarda en un fichero los datos recibidos para realizar la entrega.
 
-```
-void datosenvio()
-{
-    FILE *clientes;
-    enviar datos;
+        ```
+           void datosenvio()
+           {
+               FILE *clientes;
+               enviar datos;
 
-    printf("Añada sus datos para realizar la entrega\n");
-    printf("Introduzca su nombre \n");
-    scanf("%s",&datos.nombre);
-    printf("Introduzca sus apellidos\n");
-    scanf("%s",&datos.apellido);
-    printf("Introduzca un telefono de contacto\n");
-    scanf("%d",&datos.telefono);
-    printf("Introduzca la direccion del envio\n");
-    scanf("%s",datos.direccion);
-
-
-    clientes = fopen("usuarios.txt","w");
-    if (clientes == NULL)
-        {
-        printf("Error al abrir el fichero.\n");
-        return -1;
-        }
-    else
-        {
-        fprintf(clientes,"Nombre:%49s\n Apellidos:%49s\n Telefono de contacto:%d\n Direccion:%s\n", datos.nombre, datos.apellido, datos.telefono, datos.direccion  );
-
-        fclose(clientes);
-
-        }
-}
-```
-
-    5. Muestra en pantalla la fecha actual.
-
-```
-void Fecha()
-{
-    time_t t;
-    struct tm *tm;
-    char fecha_dia[100];
-
-    t = time(NULL);
-
-    tm = localtime(&t);
-    strftime(fecha_dia, 100, "%d/%m/%Y", tm);
-    printf(" Fecha actual: %s", fecha_dia);
-}
-```
-
-    6. Integra una pequeña pausa al programa.
-
-```
-void delay(int number_of_seconds)
-{
-
-    int milli_seconds = 1000 * number_of_seconds;
+               printf("Añada sus datos para realizar la entrega\n");
+               printf("Introduzca su nombre \n");
+               scanf("%s",&datos.nombre);
+               printf("Introduzca sus apellidos\n");
+               scanf("%s",&datos.apellido);
+               printf("Introduzca un telefono de contacto\n");
+               scanf("%d",&datos.telefono);
+               printf("Introduzca la direccion del envio\n");
+               scanf("%s",datos.direccion);
 
 
-    clock_t start_time = clock();
+               clientes = fopen("usuarios.txt","w");
+               if (clientes == NULL)
+                   {
+                   printf("Error al abrir el fichero.\n");
+                   return -1;
+                   }
+               else
+                   {
+                   fprintf(clientes,"Nombre:%49s\n Apellidos:%49s\n Telefono de contacto:%d\n Direccion:%s\n", datos.nombre, datos.apellido,                                  
+                      datos.telefono, datos.direccion  );
+
+                   fclose(clientes);
+
+                   }
+           }
+        ```
+
+    1. Muestra en pantalla la fecha actual.
+
+        ```
+           void Fecha()
+           {
+               time_t t;
+               struct tm *tm;
+               char fecha_dia[100];
+
+               t = time(NULL);
+
+               tm = localtime(&t);
+               strftime(fecha_dia, 100, "%d/%m/%Y", tm);
+               printf(" Fecha actual: %s", fecha_dia);
+           }
+        ```
 
 
-    while (clock() < start_time + milli_seconds);
-}
-```
+    1. Integra una pequeña pausa al programa.
+
+
+        ```
+           void delay(int number_of_seconds)
+           {
+
+               int milli_seconds = 1000 * number_of_seconds;
+
+
+               clock_t start_time = clock();
+
+
+               while (clock() < start_time + milli_seconds);
+           }
+        ```
 
 * El programa principal, todo ello dentro de un switch-case para que el cliente pueda realizar la compra en las distintas tiendas del mercado, repitiendo el bucle tantas veces como sea necesario.
 * 7 ficheros. Uno por cada una de las distintas tiendas del mercado, enumerando los distintos productos e indicando su precio. `letero.txt` que contiene el letrero y `ImagenMercadoEtsidi.txt` que muestra la disposición del mercado. Y por ultimo `usuarios.txt` que almacena los datos introducidos para la entrega, guardando nombre, apellido, número de teléfono y dirección de entrega.
+
+**Tiendas:**
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen8.png)
+
+**Letreto.txt:**
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen10.png)
+
+**ImagenMercadoEtsidi.txt:**
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen9.png)
+
+
+
   
 ## Diagrama de flujo
 
@@ -167,7 +185,7 @@ Si elige que si, seguirá en esa misma sección. Si elige que no, le dará a ele
 
 ![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen6.png)
 
-El programa además se encarga de hacer una suma del precio de las distintas tiendas mostrando el pantalla el precio total de la compra.
+El programa se encarga de hacer una suma del precio de las distintas tiendas mostrando el pantalla el precio total de la compra.
 
 Cuando se elige finalizar la compra, el programa le pide al usuario unos datos para realizar el envió a domicilio almacenándolos en un fichero. Le solicita nombre, apellidos, numero de teléfono y dirección de envío.
 
