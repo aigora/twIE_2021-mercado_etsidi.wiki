@@ -21,7 +21,9 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
         printf ("\t\t\t\t\t\t     Elige una opcion: ");
     }
 ```
+
     2. Abre un fichero que corresponde a las disposición de la tiendas.
+
 ```
 void ImagenMercado()
 {
@@ -41,7 +43,9 @@ void ImagenMercado()
     printf("\n");
 }
 ```
+
     3. Abre un fichero que corresponde al letrero del mercado.
+
 ```
 void ImagenLetrero()
 {
@@ -62,7 +66,9 @@ void ImagenLetrero()
     delay(2);
 }
 ```
+
     4. Guarda en un fichero los datos recibidos para realizar la entrega.
+
 ```
 void datosenvio()
 {
@@ -97,6 +103,7 @@ void datosenvio()
 ```
 
     5. Muestra en pantalla la fecha actual.
+
 ```
 void Fecha()
 {
@@ -111,7 +118,9 @@ void Fecha()
     printf(" Fecha actual: %s", fecha_dia);
 }
 ```
+
     6. Integra una pequeña pausa al programa.
+
 ```
 void delay(int number_of_seconds)
 {
