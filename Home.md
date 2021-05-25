@@ -5,20 +5,21 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 * 2 estructuras donde se incluyen las variables acerca de los distintos productos y de realizar el envío a domicilio.
 * 6 funciones. Las cuales realizan:
     1. Muestra en pantalla el menú inicial, enumerando las distintas secciones del mercado.
-       'void MenuMercado()
-    {
-        printf("\t\t\t\t\t-----------------------------------------\n");
-        printf("\t\t\t\t\t-------------MERCADO ETSIDI.COM----------\n");
-        printf("\t\t\t\t\t-----------------------------------------\n\n");
-        Fecha();
-        printf("\n");
-        printf ("\t\t\t\t\t\t     1.-Charcuteria\n\n");
-        printf ("\t\t\t\t\t\t     2.-Pescaderia\n\n");
-        printf ("\t\t\t\t\t\t     3.-Panaderia\n\n");
-        printf ("\t\t\t\t\t\t     4.-Fruteria\n\n");
-        printf ("\t\t\t\t\t\t     5.-Salir del programa\n\n");
-        printf ("\t\t\t\t\t\t     Elige una opcion: ");
-    }'
+
+       'void MenuMercado()'
+    '{'
+        'printf("\t\t\t\t\t-----------------------------------------\n");'
+        'printf("\t\t\t\t\t-------------MERCADO ETSIDI.COM----------\n");'
+        'printf("\t\t\t\t\t-----------------------------------------\n\n");'
+        'Fecha();'
+        'printf("\n");'
+        'printf ("\t\t\t\t\t\t     1.-Charcuteria\n\n");'
+        'printf ("\t\t\t\t\t\t     2.-Pescaderia\n\n");'
+        'printf ("\t\t\t\t\t\t     3.-Panaderia\n\n");'
+        'printf ("\t\t\t\t\t\t     4.-Fruteria\n\n");'
+        'printf ("\t\t\t\t\t\t     5.-Salir del programa\n\n");'
+        'printf ("\t\t\t\t\t\t     Elige una opcion: ");'
+    '}'
     2. Abre un fichero que corresponde a las disposición de la tiendas.
     3. Abre un fichero que corresponde al letrero del mercado.
     4. Guarda en un fichero los datos recibidos para realizar la entrega.
