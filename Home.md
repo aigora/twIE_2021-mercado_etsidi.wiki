@@ -1,4 +1,7 @@
+# Bienvenidos a la Wiki de MecadoEtsidi!
 
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/logo.png)
 
 El objetivo inicial del trabajo era crear una simulación web de un mercado tradicional. En este mercado habría distintas secciones en las que podrías informarte acerca de los productos que dispone cada una, pudiendo realizar la compra online con opción de envío a domicilio, evitando aglomeraciones y reduciendo el riego de contagio. El programa esta organizado de la siguiente manera:
 * 2 estructuras donde se incluyen las variables acerca de los distintos productos y de realizar el envío a domicilio.
