@@ -3,6 +3,28 @@
 
 El objetivo inicial del trabajo era crear una simulación web de un mercado tradicional. En este mercado habría distintas secciones en las que podrías informarte acerca de los productos que dispone cada una, pudiendo realizar la compra online con opción de envío a domicilio, evitando aglomeraciones y reduciendo el riego de contagio. El programa esta organizado de la siguiente manera:
 * 2 estructuras donde se incluyen las variables acerca de los distintos productos y de realizar el envío a domicilio.
+
+     ```
+           typedef struct
+           {
+	          int orden;
+	          char tipo[50];
+	          char unidad_peso[5];
+	          float peso;
+	          float precio;
+           }productos;
+     ```
+
+     ```
+           typedef struct {
+	          char nombre[50];
+	          char apellido[50];
+	          int telefono;
+	          char direccion[100];
+           }enviar;
+     ```
+          
+
 * 6 funciones. Las cuales realizan:
     1. Muestra en pantalla el menú inicial, enumerando las distintas secciones del mercado.
         ```
