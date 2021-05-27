@@ -176,17 +176,29 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 * El programa principal, todo ello dentro de un switch-case para que el cliente pueda realizar la compra en las distintas tiendas del mercado, repitiendo el bucle tantas veces como sea necesario.
 * 7 ficheros. Uno por cada una de las distintas tiendas del mercado, enumerando los distintos productos e indicando su precio. `letero.txt` que contiene el letrero y `ImagenMercadoEtsidi.txt` que muestra la disposición de las tiendas dentro del mercado. Y por ultimo `usuarios.txt` que almacena los datos introducidos para la entrega, guardando nombre, apellido, número de teléfono y dirección de entrega.
 
-**Tiendas:**
+**charcuteria.txt**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen8.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/charcuteria.png)
+
+**fruteria.txt**
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/fruteria.png)
+
+**panaderia.txt**
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/panaderia.png)
+
+**pescaderia.txt**
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/pescaderia.png)
 
 **Letreto.txt:**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen10.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/letrero.png)
 
 **ImagenMercadoEtsidi.txt:**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen9.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/imagenmercado.png)
 
 
 
