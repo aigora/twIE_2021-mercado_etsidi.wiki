@@ -241,7 +241,7 @@ Si el usuario elige que no, se le preguntará si desea seguir comprando.
 
 Si el usuario elige que sí quiere seguir comprando en la tienda entonces se mostrara en pantalla el menú principal donde aparecerán todas las secciones, el usuario podrá hacer compras en otra sección y el precio se ira acumulando. Como podemos ver en el siguiente ejemplo el usuario eligió comprar en la sección de frutería.
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/2021-05-27 (16).png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/2021-05-27(16).png)
 
 Una vez elegido el producto y la cantidad que se desee comprar, se imprimirá el precio de la compra en la sección que eligió y también se imprimirá el precio total acumulado de las 2 compras que se ha realizado, cabe aclarar que cuando el usuario introduce una opción no valida cuando se le pregunta si desea seguir comprando en esa sección, el programa imprimirá que es incorrecto y le volverá a hacer la pregunta al usuario.
 
