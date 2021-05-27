@@ -173,7 +173,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
            }
         ```
 
-* El programa principal, todo ello dentro de un switch-case para que el cliente pueda realizar la compra en las distintas tiendas del mercado, repitiendo el bucle tantas veces como sea necesario.
+* La función principal, todo ello dentro de un switch-case para que el cliente pueda realizar la compra en las distintas tiendas del mercado, repitiendo el bucle tantas veces como sea necesario.
 * 7 ficheros. Uno por cada una de las distintas tiendas del mercado, enumerando los distintos productos e indicando su precio. `letero.txt` que contiene el letrero y `ImagenMercadoEtsidi.txt` que muestra la disposición de las tiendas dentro del mercado. Y por ultimo `usuarios.txt` que almacena los datos introducidos para la entrega, guardando nombre, apellido, número de teléfono y dirección de entrega.
 
 **charcuteria.txt**
@@ -219,7 +219,11 @@ Luego de unos segundos una ilustración de un supermercado y la disposición de 
 
 ![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/2.png)
 
-Cualquiera de las tiendas a las cuales el cliente haya decidido acceder, será una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios. En este caso, hemos elegido panadería, pero las 4 tiendas funcionan de la misma forma.
+Si el cliente elige la opción de salir del programa entonces el programa dejará de ejecutarse.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/re.png)
+
+Si el cliente elige acceder a cualquiera de las tiendas, se mostrará una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios. En este caso, hemos elegido panadería, pero las 4 tiendas funcionan de la misma forma.
 
 ![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/4.png)
 
