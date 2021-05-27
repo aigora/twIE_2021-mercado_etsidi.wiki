@@ -211,32 +211,78 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 
 ## El programa funciona de esta manera
 
-El usuario ve como carga automáticamente un letrero de MercadoEtsidi y un dibujo acerca de la disposición de las tiendas dentro del mercado.
-Una vez haya pasado la animación correspondiente, el usuario tiene que elegir a que tienda quiere acceder o en su defecto, la opción de salir del programa.
+Al ejecutar el programa al usuario le aparecerá un letrero que dirá MercadoEtsidi 
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen1.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/1.png)
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen2.png)
+Luego de unos segundos una ilustración de un supermercado y la disposición de las tiendas dentro de él aparecerá en la pantalla y también aparecerá las secciones de nuestra tienda, el usuario tiene que elegir a que sección quiere acceder o en su defecto, la opción de salir del programa.
 
-Cualquiera de las tiendas a las cuales el cliente haya decidido acceder, será una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios. En este caso, hemos elegido charcutería, pero las 4 tiendas funcionan de la misma forma.
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/2.png)
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen3.png)
+Cualquiera de las tiendas a las cuales el cliente haya decidido acceder, será una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios. En este caso, hemos elegido panadería, pero las 4 tiendas funcionan de la misma forma.
 
-Elegirá el producto que desee y la cantidad que corresponda. Una vez lo haya elegido se le preguntara si desea seguir comprando en esa misma tienda. 
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/4.png)
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen4.png)
+El cliente deberá elegir el producto que desee, una vez elegido el producto se imprimirá en pantalla el nombre del producto y se le pedirá la cantidad que desee comprar de dicho producto. Una vez lo haya elegido se imprimirá en pantalla el precio del producto y también el precio de la compra total acumulada, luego de eso se le preguntará si desea seguir comprando en esa misma sección. 
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen5.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/5.png)
 
-Si elige que si, seguirá en esa misma sección. Si elige que no, le dará a elegir entre comprar en otra tienda y volver al menú principal, repitiendo este paso tantas veces como desee o elegir finalizar la compra.
+Si el usuario elige que sí quiere seguir comprando en la misma sección entonces se mostrara en pantalla el menú de la misma sección, en este caso de la sección de panadería para que el usuario haga mas compras, este paso se puede repetir las veces que se desee.
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen6.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/4.png)
 
-El programa se encarga de hacer una suma del precio de las distintas tiendas mostrando el pantalla el precio total de la compra.
+Si el usuario elige que no, se le preguntará si desea seguir comprando.
+ 
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/6.png)
 
-Cuando se elige finalizar la compra, el programa le pide al usuario unos datos para realizar el envió a domicilio almacenándolos en un fichero. Le solicita nombre, apellidos, numero de teléfono y dirección de envío.
+Si el usuario elige que sí quiere seguir comprando en la tienda entonces se mostrara en pantalla el menú principal donde aparecerán todas las secciones, el usuario podrá hacer compras en otra sección y el precio se ira acumulando. Como podemos ver en el siguiente ejemplo el usuario eligió comprar en la sección de frutería.
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/Imagen7.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/2021-05-27 (16).png)
+
+Una vez elegido el producto y la cantidad que se desee comprar, se imprimirá el precio de la compra en la sección que eligió y también se imprimirá el precio total acumulado de las 2 compras que se ha realizado, cabe aclarar que cuando el usuario introduce una opción no valida cuando se le pregunta si desea seguir comprando en esa sección, el programa imprimirá que es incorrecto y le volverá a hacer la pregunta al usuario.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/17.png)
+
+De igual manera se le preguntara al usuario si desea seguir comprando en la tienda.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/6.png)
+
+Si el usuario elige que no desea seguir comprando en la tienda el programa se encarga de hacer una suma del precio de las distintas compras realizadas y muestra en pantalla el precio total de la compra, como siguiente paso se le pide al usuario sus datos para completar el pago y el posterior envío de sus productos.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/7.png)
+
+
+El programa le solicita al usuario nombre, apellidos, numero de teléfono, dirección de envío, numero de tarjeta de crédito y le pide al usuario que introduzca el saldo de su tarjeta, Los datos que el usuario pondrá se almacenarán en un fichero llamado `usuarios.txt`.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/8.png)
+
+Una vez introducida la cantidad, Se imprime en pantalla los datos del usuario a excepción de el numero de tarjeta y el saldo, El programa preguntará si los datos son correctos.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/10.png)
+
+En este ejemplo el usuario respondió que los datos eran correctos pero el saldo que introdujo es menor al precio total de la compra, entonces el programa le comunica que el saldo es insuficiente y le pide nuevamente que introduzca un saldo, este se repetirá hasta que el cliente introduzca un saldo mayor o igual a la compra.
+ 
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/12.png)
+
+Una vez se introdujo un saldo valido el programa preguntará nuevamente si los datos son correctos.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/13.png)
+
+Una vez se confirma que los datos son correctos, luego de unos segundos se le comunicará al usuario que la compra se hizo correctamente.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/14.png)
+
+Una vez realizada la compra se le preguntara al cliente si desea salir de la pagina del Mercado.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/15.png)
+
+Si el cliente elige que no desea salir del mercado se volverá a mostrar en pantalla el menú principal permitiéndole hacer las compras que desee las veces que el usuario quiera.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/16.png)
+
+Si el cliente elige que sí desea salir del mercado, entonces el programa dejara de ejecutarse.
+
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/18.png) 
 
 
 
