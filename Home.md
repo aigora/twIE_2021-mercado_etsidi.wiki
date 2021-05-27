@@ -178,27 +178,27 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 
 **charcuteria.txt**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/charcuteria.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/charcuteria.png)
 
 **fruteria.txt**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/fruteria.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/fruteria.png)
 
 **panaderia.txt**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/panaderia.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/panaderia.png)
 
 **pescaderia.txt**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/pescaderia.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/pescaderia.png)
 
 **Letreto.txt:**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/letrero.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/letrero.png)
 
 **ImagenMercadoEtsidi.txt:**
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/Images/imagenmercado.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/imagenmercado.png)
 
 
 
