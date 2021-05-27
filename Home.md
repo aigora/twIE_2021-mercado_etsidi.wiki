@@ -12,7 +12,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
            #include <time.h>
      ```
 
-* 2 estructuras donde se incluyen las variables acerca de los distintos productos y de realizar el envío a domicilio.
+* 2 estructuras, en la primera se incluyen las variables acerca de los distintos productos y la segunda es para guardar los datos del cliente para la realización del envío a domicilio y el previo pago con tarjeta de credito.
 
      ```
            typedef struct
@@ -26,17 +26,20 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
      ```
 
      ```
-           typedef struct {
-	          char nombre[50];
-	          char apellido[50];
-	          int telefono;
-	          char direccion[100];
-           }enviar;
+           typedef struct 
+           {
+                  char nombre[50];
+                  char apellido[50];
+                  int telefono;
+                  char direccion[100];
+                  int tarjeta;
+                  float saldo;
+            }enviar;
      ```
           
 
 * 6 funciones. Las cuales realizan:
-    1. Muestra en pantalla el menú inicial, enumerando las distintas secciones del mercado.
+    1. Muestra en pantalla el menú inicial, enumerando las distintas secciones del mercado y la opción de salir del programa.
         ```
            void MenuMercado()
            {
@@ -54,7 +57,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
            }
           ```
 
-    1. Abre un fichero que corresponde a las disposición de la tiendas.
+    2. Abre un fichero que corresponde a una imagen en la que se trata de ilustrar un supermercado con las secciones de nuestro MERCADO ETSIDI.
 
         ```
            void ImagenMercado()
@@ -76,7 +79,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
               }
         ```
 
-    1. Abre un fichero que corresponde al letrero del mercado.
+    3. Abre un fichero que corresponde al letrero que muestra el nombre de la empresa: MERCADO ETSIDI.
 
         ```
            void ImagenLetrero()
@@ -99,7 +102,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
              }
         ```
 
-    1. Guarda en un fichero los datos recibidos para realizar la entrega.
+    4. Esta función guarda en un fichero los datos recibidos del cliente para realizar la entrega.
 
         ```
            void datosenvio()
@@ -135,7 +138,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
            }
         ```
 
-    1. Muestra en pantalla la fecha actual.
+    5.Esta función muestra en pantalla la fecha actual en tiempo real.
 
         ```
            void Fecha()
@@ -153,7 +156,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
         ```
 
 
-    1. Integra una pequeña pausa al programa.
+    6. Esta función trabaja generando una pausa de "x" segundos en el lugar donde se haya llamado a dicha función en el código.
 
 
         ```
