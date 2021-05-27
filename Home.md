@@ -138,7 +138,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
            }
         ```
 
-    5.Esta función muestra en pantalla la fecha actual en tiempo real.
+    5. Esta función muestra en pantalla la fecha actual en tiempo real.
 
         ```
            void Fecha()
