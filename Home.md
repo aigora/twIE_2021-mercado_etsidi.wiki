@@ -198,7 +198,7 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
         ```
 
 * La función principal, todo ello dentro de un switch-case para que el cliente pueda realizar la compra en las distintas tiendas del mercado, repitiendo el bucle tantas veces como sea necesario.
-* 7 ficheros. Uno por cada una de las distintas tiendas del mercado, enumerando los distintos productos e indicando su precio. `letero.txt` que contiene el letrero y `ImagenMercadoEtsidi.txt` que muestra la disposición de las tiendas dentro del mercado. Y por ultimo `usuarios.txt` que almacena los datos introducidos para la entrega, guardando nombre, apellido, número de teléfono y dirección de entrega.
+* 7 ficheros. Uno por cada una de las distintas tiendas del mercado, enumerando los distintos productos e indicando su precio. `letrero.txt` que contiene el letrero y `ImagenMercadoEtsidi.txt` que muestra la disposición de las tiendas dentro del mercado. Y por ultimo `usuarios.txt` que almacena los datos introducidos para la entrega, guardando nombre, apellido, número de teléfono y dirección de entrega.
 
 **charcuteria.txt**
 
@@ -282,23 +282,23 @@ Si el usuario elige que no desea seguir comprando en la tienda el programa se en
 
 El programa le solicita al usuario nombre, apellidos, numero de teléfono, dirección de envío, numero de tarjeta de crédito y le pide al usuario que introduzca el saldo de su tarjeta, Los datos que el usuario pondrá se almacenarán en un fichero llamado `usuarios.txt`.
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/8.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/21.png)
 
 Una vez introducida la cantidad, Se imprime en pantalla los datos del usuario a excepción de el numero de tarjeta y el saldo, El programa preguntará si los datos son correctos.
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/10.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/23.png)
 
 En este ejemplo el usuario respondió que los datos eran correctos pero el saldo que introdujo es menor al precio total de la compra, entonces el programa le comunica que el saldo es insuficiente y le pide nuevamente que introduzca un saldo, este se repetirá hasta que el cliente introduzca un saldo mayor o igual a la compra.
  
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/12.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/22.png)
 
 Una vez se introdujo un saldo valido el programa preguntará nuevamente si los datos son correctos.
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/13.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/25.png)
 
 Una vez se confirma que los datos son correctos, luego de unos segundos se le comunicará al usuario que la compra se hizo correctamente.
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/14.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/24.png)
 
 Una vez realizada la compra se le preguntara al cliente si desea salir de la pagina del Mercado.
 
