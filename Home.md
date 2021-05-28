@@ -245,7 +245,7 @@ Luego de unos segundos una ilustración de un supermercado y la disposición de 
 
 Si el cliente elige la opción de salir del programa entonces el programa dejará de ejecutarse.
 
-![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/20.png)
+![](https://github.com/aigora/twIE_2021-mercado_etsidi/blob/master/images/26.png)
 
 Si el cliente elige acceder a cualquiera de las tiendas, se mostrará una nueva pagina en la que le aparecerán una lista de productos con sus respectivos precios. En este caso, hemos elegido panadería, pero las 4 tiendas funcionan de la misma forma.
 
