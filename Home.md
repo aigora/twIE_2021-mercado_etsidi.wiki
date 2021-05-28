@@ -30,9 +30,9 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
            {
                   char nombre[50];
                   char apellido[50];
-                  int telefono;
+                  long int telefono;
                   char direccion[100];
-                  int tarjeta;
+                  long int tarjeta;
                   float saldo;
             }enviar;
      ```
@@ -85,57 +85,80 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
            void ImagenLetrero()
            {
                char c;
-               FILE *fd;
-
+               FILE *letrero;
                printf("\033[2J");
-
-               fd = fopen("letrero.txt", "r");
-
-               if (fd == NULL)
-                  {
-                     printf("\nEl fichero no pudo ser abierto.");
-                  }
-               while (fscanf(fd,"%c",&c) != EOF)
+               letrero = fopen("letrero.txt", "r");//se abre el fichero que contiene el letrero en modo lectura
+                if (letrero == NULL)
+                   {
+                    printf("\nEl fichero no pudo ser abierto.");
+                     }
+               while (fscanf(letrero,"%c",&c) != EOF)
                printf ("%c",c);
                printf("\n");
+               fclose(letrero);
                delay(2);
-             }
+            }
         ```
 
     4. Esta función guarda en un fichero los datos recibidos del cliente para realizar la entrega.
 
         ```
-           void datosenvio()
-           {
-               FILE *clientes;
-               enviar datos;
+             void datosenvio(float pacumulado)
+            {
+              FILE *clientes;
+              enviar datos;
+              int eleccion_datos;
 
-               printf("Añada sus datos para realizar la entrega\n");
-               printf("Introduzca su nombre \n");
-               scanf("%s",&datos.nombre);
-               printf("Introduzca sus apellidos\n");
-               scanf("%s",&datos.apellido);
-               printf("Introduzca un telefono de contacto\n");
-               scanf("%d",&datos.telefono);
-               printf("Introduzca la direccion del envio\n");
-               scanf("%s",datos.direccion);
+                printf("Necesitamos sus datos para realizar la entrega\n\n");
+                 do{
+                    printf("Introduzca su nombre separado con guiones (-):\n\n");
+                    scanf("%s",datos.nombre);
+                    printf("Introduzca sus apellidos separados con guiones (-):\n\n");
+                    scanf("%s",datos.apellido);
+                    printf("Introduzca un telefono de contacto:\n\n");
+                    scanf("%li",&datos.telefono);
+                    printf("Introduzca la direccion del envio separado con guiones (-):\n\n");
+                    scanf("%s",datos.direccion);
+                    printf("Introduzca el numero de su Tarjeta de credito:\n\n");
+                    scanf("%li",&datos.tarjeta);
+                    do{
+                       printf ("Introduzca el saldo de su tarjeta de credito:\n\n");
+                       scanf("%f",&datos.saldo);
+                       clientes = fopen("usuarios.txt","w");//Apertura de fichero en modo escritura para guardar los datos del cliente
+                       if (clientes == NULL)
+                        {
+                         printf("Error al abrir el fichero.\n");
+                         }
+                       else
+                         {
+            fprintf(clientes,"Nombre:%s\nApellido:%s\nTelefono:%li\nDireccion:%s\nTarjeta:%li\nSaldo:%f\n",datos.nombre,datos.apellido,datos.telefono,datos.direccion,datos.tarjeta,datos.saldo );
+            fclose(clientes);
+            }
+	delay (1);
+	printf("\033[2J");
+        printf("Muchas gracias: %s %s \n\n",datos.nombre,datos.apellido);
+        printf("El envio se realizara a la direccion: %s\n\n",datos.direccion);
+        printf("Para cualquier informacion lo llamaremos al numero: %li\n\n",datos.telefono);
+        do{
+        printf("\nSon estos datos correctos?\n\n");
+        printf("1.-Si\n\n");
+        printf("2.-No\n\n");
+        scanf ("%i",&eleccion_datos);
+        if (eleccion_datos != 2 && eleccion_datos !=1)
+        {
+            printf ("Opcion incorrecta, seleccione una opcion valida\n");
+        }
+        }while (eleccion_datos != 2 && eleccion_datos != 1);
+        delay (1);
+	if (datos.saldo<pacumulado)
+        {
+         printf ("No tiene saldo suficiente!!\n\n");
+        }
+        }while (datos.saldo<pacumulado);
 
 
-               clientes = fopen("usuarios.txt","w");
-               if (clientes == NULL)
-                   {
-                   printf("Error al abrir el fichero.\n");
-                   return -1;
-                   }
-               else
-                   {
-                   fprintf(clientes,"Nombre:%49s\n Apellidos:%49s\n Telefono de contacto:%d\n Direccion:%s\n", datos.nombre, datos.apellido,                                  
-                      datos.telefono, datos.direccion  );
-
-                   fclose(clientes);
-
-                   }
-           }
+    }while (eleccion_datos==2);
+}
         ```
 
     5. Esta función muestra en pantalla la fecha actual en tiempo real.
