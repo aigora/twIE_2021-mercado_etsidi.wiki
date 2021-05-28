@@ -158,7 +158,8 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
 
 
     }while (eleccion_datos==2);
-}
+    }
+        
         ```
 
     5. Esta función muestra en pantalla la fecha actual en tiempo real.
