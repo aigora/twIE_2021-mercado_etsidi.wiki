@@ -131,34 +131,34 @@ El objetivo inicial del trabajo era crear una simulación web de un mercado trad
                          }
                        else
                          {
-            fprintf(clientes,"Nombre:%s\nApellido:%s\nTelefono:%li\nDireccion:%s\nTarjeta:%li\nSaldo:%f\n",datos.nombre,datos.apellido,datos.telefono,datos.direccion,datos.tarjeta,datos.saldo );
-            fclose(clientes);
-            }
-	delay (1);
-	printf("\033[2J");
-        printf("Muchas gracias: %s %s \n\n",datos.nombre,datos.apellido);
-        printf("El envio se realizara a la direccion: %s\n\n",datos.direccion);
-        printf("Para cualquier informacion lo llamaremos al numero: %li\n\n",datos.telefono);
-        do{
-        printf("\nSon estos datos correctos?\n\n");
-        printf("1.-Si\n\n");
-        printf("2.-No\n\n");
-        scanf ("%i",&eleccion_datos);
-        if (eleccion_datos != 2 && eleccion_datos !=1)
-        {
-            printf ("Opcion incorrecta, seleccione una opcion valida\n");
-        }
-        }while (eleccion_datos != 2 && eleccion_datos != 1);
-        delay (1);
-	if (datos.saldo<pacumulado)
-        {
-         printf ("No tiene saldo suficiente!!\n\n");
-        }
-        }while (datos.saldo<pacumulado);
-
-
-    }while (eleccion_datos==2);
-    }
+                       fprintf(clientes,"Nombre:%s\n Apellido: %s\n Telefono:%li\n Direccion:%s\n Tarjeta:%li\n Saldo:%f\n ",
+                       datos.nombre,datos.apellido,datos.telefono,datos.direccion,
+                       datos.tarjeta,datos.saldo );
+                       fclose(clientes);
+                          }
+	               delay (1);
+	             printf("\033[2J");
+                     printf("Muchas gracias: %s %s \n\n",datos.nombre,datos.apellido);
+                     printf("El envio se realizara a la direccion: %s\n\n",datos.direccion);
+                     printf("Para cualquier informacion lo llamaremos al numero: %li\n\n",datos.telefono);
+                     do{
+                     printf("\nSon estos datos correctos?\n\n");
+                     printf("1.-Si\n\n");
+                     printf("2.-No\n\n");
+                     scanf ("%i",&eleccion_datos);
+                      if (eleccion_datos != 2 && eleccion_datos !=1)
+                       {
+                        printf ("Opcion incorrecta, seleccione una opcion valida\n");
+                       }
+                     }while (eleccion_datos != 2 && eleccion_datos != 1);
+                     delay (1);
+	              if (datos.saldo<pacumulado)
+                       {
+                        printf ("No tiene saldo suficiente!!\n\n");
+                       }
+                      }while (datos.saldo<pacumulado);
+                   }while (eleccion_datos==2);
+                 }
         
         ```
 
